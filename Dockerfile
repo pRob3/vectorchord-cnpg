@@ -14,7 +14,7 @@
 # bookworm's glibc, and trixie's glibc sorts text differently: moving the base
 # would silently invalidate every text index until a REINDEX. That is a planned
 # operation, never a patch release.
-FROM ghcr.io/cloudnative-pg/postgresql:17.12-system-bookworm@sha256:8ccbe253edf658d06d2e3c52f3a9921058d4a3c45a69f2ec5ca2aeab708761ae
+FROM ghcr.io/cloudnative-pg/postgresql:17.12-system-bookworm@sha256:dec0122a759c4b9d3d11d96e8ad6cb11f17e8d81ae2f303d82d4badd23c4277e
 
 # VectorChord is bumped by hand: the version appears twice in the URL, and the
 # checksum is the release asset's digest as GitHub reports it,
